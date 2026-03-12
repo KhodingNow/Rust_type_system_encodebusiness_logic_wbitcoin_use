@@ -1,0 +1,17 @@
+[workspace]
+members = ["examples/*",]
+
+
+[package]
+name = "rust-bitcoin-type-system-talk"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+anyhow = "1.0"          # better error handling
+thiserror = "1.0"       # for custome error types
+hex = "0.4"             # to display hex data
+rand = "0.8"            # for generating demo data
+
+[dev-dependencies]
+
